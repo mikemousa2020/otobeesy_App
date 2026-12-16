@@ -344,6 +344,12 @@ Future userPasswordUpdate(String userPassword, String userPasswordNew) {
   return ApiClient.get(api);
 }
 
+Future<http.Response> resetPasswordSendEmail(String userEmail) {
+  api =
+      "${apiUrl}ResetPasswordSendEmail?userEmail=${Uri.encodeComponent(userEmail)}${apiToAdd()}";
+  return ApiClient.post(api, body: '');
+}
+
 Future getTripSeats(int id) {
   api = "${apiUrl}GetSeats?tripSubData_Id=$id${apiToAdd()}";
   return ApiClient.get(api);
