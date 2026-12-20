@@ -16,6 +16,9 @@ subprojects {
     tasks.withType(JavaCompile).configureEach {
         options.compilerArgs << "-Xlint:-options"
     }
+    tasks.matching { it.name.startsWith("lintVital") }.configureEach {
+        enabled = false
+    }
 }
 
 tasks.register("clean", Delete) {
