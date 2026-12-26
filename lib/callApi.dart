@@ -15,7 +15,7 @@ String officeNameFrom = '';
 String officeNameTo = '';
 String payURL =
     isTest ? 'https://otobeesy.com:811/' : 'https://otobeesy.com:816';
-String paymentBaseUrl = isTest ? 'https://gobus-eg.app:813' : 'https://go-bus.com:815';
+String paymentBaseUrl = isTest ? 'https://gobus-eg.app:813' : 'https://epay.go-bus.com';
 String appTitle = companyID == 10 ? 'اتوبيسى' : 'الحصان الذهبى';
 
 List offices = [];
